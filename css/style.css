@@ -1,0 +1,23 @@
+:root{--bg:#f5f6f8;--card:#fff;--ink:#1c2430;--mute:#5d6778;--line:#d9dde4;--main:#1f5fbf;--ok:#1d7a46;--okbg:#e6f4ec;--bad:#b3261e;--badbg:#fdecea}
+@media (prefers-color-scheme:dark){:root{--bg:#12161c;--card:#1b2129;--ink:#e8ebf0;--mute:#9aa5b5;--line:#303844;--main:#7aaaf5;--ok:#6fd39b;--okbg:#153324;--bad:#ff9a91;--badbg:#3d1c1a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 system-ui,-apple-system,"Noto Sans TC","Microsoft JhengHei",sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 16px}
+header{padding-top:24px}h1{font-size:1.45rem;margin:0}h1 span{color:var(--main);margin-left:.5em;white-space:nowrap}
+header p,footer{color:var(--mute);font-size:.9rem}footer{padding-bottom:32px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin:14px 0}
+h2{font-size:1.2rem;margin:.2em 0 .6em}
+fieldset{border:0;padding:0;margin:0 0 12px;min-width:0}legend{font-weight:600;padding:0;margin-bottom:8px}
+.stem{white-space:pre-line;margin:0 0 10px;font-weight:600}
+label.opt,.row{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border:1px solid var(--line);border-radius:8px;margin:6px 0;cursor:pointer}
+label.opt:has(input:checked){border-color:var(--main);box-shadow:0 0 0 1px var(--main)}
+input[type=radio],input[type=checkbox]{margin-top:.45em;flex:none}
+button{font:inherit;padding:9px 18px;border-radius:8px;border:1px solid var(--main);background:transparent;color:var(--main);cursor:pointer;margin:4px 8px 4px 0}
+button.primary{background:var(--main);color:var(--card)}button:disabled{opacity:.45;cursor:not-allowed}
+.bar{position:sticky;bottom:0;background:var(--card);border:1px solid var(--line);border-radius:12px 12px 0 0;padding:10px 16px}
+.score{font-size:2.6rem;font-weight:700;line-height:1.2}.ok{color:var(--ok)}.bad{color:var(--bad)}
+.ans{list-style:none;padding:0}.ans li{border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin:6px 0}
+.ans li.right{background:var(--okbg);border-color:var(--ok)}.ans li.wrong{background:var(--badbg);border-color:var(--bad)}
+.note{display:block;color:var(--mute);font-size:.92rem}.meta{color:var(--mute);font-size:.88rem}
+table{width:100%;border-collapse:collapse;font-size:.95rem}th,td{border-bottom:1px solid var(--line);padding:6px;text-align:left}
+main:focus{outline:none}
